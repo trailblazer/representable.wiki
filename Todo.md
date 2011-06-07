@@ -1,0 +1,1 @@
+* Provide hash (with indifferent access) and date (?) property type
